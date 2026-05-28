@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>EV Battery Health Checker</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        .container {
+            background: white;
+            width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>EV Battery Health Prediction</h1>
+
+    <form action="/predict" method="POST">
+
+        <input type="text"
+               name="total_distance_km"
+               placeholder="Total Distance (km)">
+
+        <input type="text"
+               name="average_trip_speed_kmph"
+               placeholder="Average Trip Speed (kmph)">
+
+        <input type="text"
+               name="ambient_temperature_C"
+               placeholder="Ambient Temperature (°C)">
+
+        <input type="text"
+               name="trip_duration_min"
+               placeholder="Trip Duration (minutes)">
+
+        <input type="text"
+               name="charging_cycles"
+               placeholder="Charging Cycles">
+
+        <input type="text"
+               name="fast_charging_ratio"
+               placeholder="Fast Charging Ratio (%)">
+
+        <input type="text"
+               name="average_battery_temperature_C"
+               placeholder="Average Battery Temperature (°C)">
+
+        <br><br>
+
+        <button type="submit">
+
+            Predict Battery Health
+
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
